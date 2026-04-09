@@ -1,0 +1,46 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css");
+
+:root {
+  --black: #030712;
+  --gray1: #1f2937;
+  --gray2: #374151;
+  --gray3: #4b5563;
+  --gray4: #6b7280;
+  --gray5: #9ca3af;
+  --gray6: #c8ced3;
+  --gray7: #f3f4f6;
+  --gray8: #f7f8fa;
+  --white: #ffffff;
+
+  --shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+  --opacity: 0.6;
+
+  --transition: 0.2s;
+
+  --text-small: 0.7rem;
+  --text-medium: 1rem;
+  --text-mediumLarge: 1.5rem;
+  --text-large: 2rem;
+
+  --text-weight-xsmall: 300;
+  --text-weight-small: 400;
+  --text-weight-medium: 500;
+  --text-weight-large: 900;
+
+  --radius-small: 0.3rem;
+  --radius-medium: 0.6rem;
+  --radius-large: 2rem;
+
+  --padding-xsmall: 0.3rem;
+  --padding-small: 0.5rem;
+  --padding-medium: 1rem;
+  --padding-large: 1.5rem;
+  --padding-xlarge: 2rem;
+  --padding-xxlarge: 3rem;
+}
+* {
+  font-family: Pretendard;
+  color: var(--black);
+  font-size: var(--text-medium);
+  font-weight: var(--text-weight-small);
+}

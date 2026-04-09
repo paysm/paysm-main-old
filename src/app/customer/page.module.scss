@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem;
+  text-align: center;
+
+  &__header {
+    padding-bottom: 4rem;
+  }
+
+  &__content {
+    display: flex;
+    gap: 6rem;
+    img {
+      max-width: 10rem;
+    }
+  }
+}
+
+@media (max-width: 430px) {
+  .container {
+    padding: 1rem;
+    gap: 2rem;
+
+    &__header {
+      padding: 1rem 0;
+    }
+
+    &__content {
+      flex-direction: column;
+      gap: 2rem;
+    }
+  }
+}
